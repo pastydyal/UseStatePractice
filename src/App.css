@@ -1,0 +1,168 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: 'Inter', sans-serif;
+  background: #f5f5fa;
+  color: #242438;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  color: #25243b;
+}
+
+.task {
+  background: #ffffff;
+  padding: 28px;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  border: 1px solid #ebebf2;
+  box-shadow: 0 4px 16px rgba(35, 30, 70, 0.04);
+  transition: box-shadow 0.2s ease;
+}
+
+.task:hover {
+  box-shadow: 0 6px 22px rgba(35, 30, 70, 0.08);
+}
+
+.task h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 22px;
+  color: #29283f;
+}
+
+.task h3 {
+  font-size: 16px;
+  margin: 22px 0 12px;
+}
+
+.task p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #656579;
+}
+
+.task input {
+  display: inline-block;
+  width: 260px;
+  max-width: 100%;
+  padding: 12px 15px;
+  margin: 5px;
+  border: 1px solid #dedee9;
+  border-radius: 9px;
+  outline: none;
+  background: #fafaff;
+  color: #29283f;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.task input:focus {
+  border-color: #7967e8;
+  box-shadow: 0 0 0 3px rgba(121, 103, 232, 0.12);
+}
+
+.task input::placeholder {
+  color: #a1a1b3;
+}
+
+.task button {
+  padding: 11px 17px;
+  margin: 5px;
+  border: none;
+  border-radius: 9px;
+  background: #7563df;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.task button:hover {
+  background: #5f4dca;
+  transform: translateY(-1px);
+}
+
+.task button:active {
+  transform: translateY(0);
+}
+
+.task ul {
+  padding-left: 22px;
+}
+
+.task li {
+  margin: 12px 0;
+  padding: 8px 0;
+  color: #45455c;
+  font-size: 14px;
+}
+
+.task li button {
+  padding: 8px 12px;
+  background: #fff0f0;
+  color: #d95365;
+}
+
+.task li button:hover {
+  background: #ffe0e3;
+}
+
+.task hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #eeeeF4;
+}
+
+/* Карточка переключения темы */
+.task[style*="rgb(37, 37, 37)"] {
+  border-color: #444 !important;
+}
+
+/* Адаптация для телефона */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 25px;
+    margin-bottom: 25px;
+  }
+
+  .task {
+    padding: 20px 16px;
+  }
+
+  .task h2 {
+    font-size: 18px;
+  }
+
+  .task input {
+    width: 100%;
+    margin: 6px 0;
+  }
+
+  .task button {
+    margin: 5px 3px;
+  }
+}
